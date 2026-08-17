@@ -113,6 +113,9 @@ final class ProfileViewController: UIViewController {
 
     @objc
     private func logoutTapped() {
+        KeychainHelper.delete(forKey: KeychainKeys.token)
+        KeychainHelper.delete(forKey: KeychainKeys.email)
+
         navigationController?.presentingViewController?.dismiss(animated: true)
     }
 }

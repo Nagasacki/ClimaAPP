@@ -65,6 +65,9 @@ final class LoginViewModel {
                 responseType: LoginResponseModel.self
             )
 
+            KeychainHelper.save(response.token, forKey: KeychainKeys.token)
+            KeychainHelper.save(cleanEmail, forKey: KeychainKeys.email)
+
             updateState(.success(response.token))
         } catch {
             let message = (error as? LocalizedError)?.errorDescription

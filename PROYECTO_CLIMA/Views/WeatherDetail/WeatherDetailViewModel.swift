@@ -16,6 +16,7 @@ final class WeatherDetailViewModel {
         let feelsLike: String
         let humidity: String
         let wind: String
+        let isSevere: Bool
     }
 
     private let networkService: NetworkService
@@ -53,7 +54,8 @@ final class WeatherDetailViewModel {
                 condition: WeatherCodeFormatter.description(for: current.weatherCode),
                 feelsLike: "\(Int(current.apparentTemperature))°C",
                 humidity: "\(current.relativeHumidity2m)%",
-                wind: "\(Int(current.windSpeed10m)) km/h"
+                wind: "\(Int(current.windSpeed10m)) km/h",
+                isSevere: WeatherCodeFormatter.isSevere(code: current.weatherCode)
             )
 
             onStateChange?(.success)

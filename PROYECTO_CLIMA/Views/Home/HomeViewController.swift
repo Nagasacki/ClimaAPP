@@ -136,6 +136,8 @@ import UIKit
               setupActions()
               bindViewModel()
               loadWeather()
+
+              NotificationHelper.requestAuthorizationIfNeeded()
         }
 
 

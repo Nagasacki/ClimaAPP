@@ -42,6 +42,10 @@
 		00000000000000000000005D /* WeatherCodeFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000005C /* WeatherCodeFormatter.swift */; };
 		000000000000000000000060 /* PROYECTO_CLIMA.xcdatamodeld in Resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000005F /* PROYECTO_CLIMA.xcdatamodeld */; };
 		000000000000000000000062 /* CoreData.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 000000000000000000000061 /* CoreData.framework */; };
+		000000000000000000000066 /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000065 /* KeychainHelper.swift */; };
+		000000000000000000000068 /* NotificationHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000067 /* NotificationHelper.swift */; };
+		00000000000000000000006A /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 000000000000000000000069 /* Security.framework */; };
+		00000000000000000000006C /* UserNotifications.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 00000000000000000000006B /* UserNotifications.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -82,6 +86,10 @@
 		00000000000000000000005C /* WeatherCodeFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherCodeFormatter.swift; sourceTree = "<group>"; };
 		00000000000000000000005E /* PROYECTO_CLIMA.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = PROYECTO_CLIMA.xcdatamodel; sourceTree = "<group>"; };
 		000000000000000000000061 /* CoreData.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreData.framework; path = System/Library/Frameworks/CoreData.framework; sourceTree = SDKROOT; };
+		000000000000000000000065 /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		000000000000000000000067 /* NotificationHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationHelper.swift; sourceTree = "<group>"; };
+		000000000000000000000069 /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
+		00000000000000000000006B /* UserNotifications.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UserNotifications.framework; path = System/Library/Frameworks/UserNotifications.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -90,6 +98,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				000000000000000000000062 /* CoreData.framework in Frameworks */,
+				00000000000000000000006A /* Security.framework in Frameworks */,
+				00000000000000000000006C /* UserNotifications.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -108,6 +118,8 @@
 				000000000000000000000063 /* Persistence */,
 				00000000000000000000005F /* PROYECTO_CLIMA.xcdatamodeld */,
 				000000000000000000000061 /* CoreData.framework */,
+				000000000000000000000069 /* Security.framework */,
+				00000000000000000000006B /* UserNotifications.framework */,
 				000000000000000000000033 /* Main.storyboard */,
 				000000000000000000000034 /* LaunchScreen.storyboard */,
 				000000000000000000000035 /* Assets.xcassets */,
@@ -163,6 +175,8 @@
 				00000000000000000000004A /* Extensions */,
 				00000000000000000000004B /* Constants */,
 				000000000000000000000064 /* Formatters */,
+				00000000000000000000006D /* Security */,
+				00000000000000000000006E /* Notifications */,
 			);
 			path = Helpers;
 			sourceTree = "<group>";
@@ -173,6 +187,22 @@
 				00000000000000000000005C /* WeatherCodeFormatter.swift */,
 			);
 			path = Formatters;
+			sourceTree = "<group>";
+		};
+		00000000000000000000006D /* Security */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000065 /* KeychainHelper.swift */,
+			);
+			path = Security;
+			sourceTree = "<group>";
+		};
+		00000000000000000000006E /* Notifications */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000067 /* NotificationHelper.swift */,
+			);
+			path = Notifications;
 			sourceTree = "<group>";
 		};
 		000000000000000000000063 /* Persistence */ = {
@@ -374,6 +404,8 @@
 				000000000000000000000059 /* CoreDataStack.swift in Sources */,
 				00000000000000000000005B /* FavoriteCity.swift in Sources */,
 				00000000000000000000005D /* WeatherCodeFormatter.swift in Sources */,
+				000000000000000000000066 /* KeychainHelper.swift in Sources */,
+				000000000000000000000068 /* NotificationHelper.swift in Sources */,
 				00000000000000000000000E /* Endpoint.swift in Sources */,
 				000000000000000000000010 /* NetworkError.swift in Sources */,
 				000000000000000000000012 /* NetworkService.swift in Sources */,

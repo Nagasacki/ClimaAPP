@@ -36,4 +36,14 @@ enum WeatherCodeFormatter {
             return "Desconocido"
         }
     }
+
+    static func isSevere(code: Int) -> Bool {
+        switch code {
+        case 61, 63, 65, 71, 73, 75, 80, 81, 82, 95, 96, 99:
+            return true
+
+        default:
+            return false
+        }
+    }
 }

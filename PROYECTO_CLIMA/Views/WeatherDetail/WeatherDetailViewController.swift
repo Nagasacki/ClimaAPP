@@ -154,6 +154,7 @@ final class WeatherDetailViewController: UIViewController {
                 self.activityIndicator.stopAnimating()
                 self.weatherCard.isHidden = false
                 self.updateUI()
+                self.notifyIfSevere()
 
             case let .error(message):
                 self.activityIndicator.stopAnimating()
@@ -176,6 +177,15 @@ final class WeatherDetailViewController: UIViewController {
         feelsLikeValueLabel.text = weather.feelsLike
         humidityValueLabel.text = weather.humidity
         windValueLabel.text = weather.wind
+    }
+
+    private func notifyIfSevere() {
+        guard let weather = viewModel.weather, weather.isSevere else { return }
+
+        NotificationHelper.notifySevereWeather(
+            cityName: cityName,
+            condition: weather.condition
+        )
     }
 
     private func showAlert(message: String) {

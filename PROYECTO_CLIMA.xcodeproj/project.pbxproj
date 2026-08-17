@@ -1,0 +1,543 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000000000000000000000002 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000001 /* AppDelegate.swift */; };
+		000000000000000000000004 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000003 /* SceneDelegate.swift */; };
+		000000000000000000000006 /* PrimaryButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000005 /* PrimaryButton.swift */; };
+		000000000000000000000008 /* UIView+Constraints.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000007 /* UIView+Constraints.swift */; };
+		00000000000000000000000A /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000009 /* AppConfig.swift */; };
+		00000000000000000000000C /* HTTPMethod.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000B /* HTTPMethod.swift */; };
+		00000000000000000000000E /* Endpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000D /* Endpoint.swift */; };
+		000000000000000000000010 /* NetworkError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000F /* NetworkError.swift */; };
+		000000000000000000000012 /* NetworkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000011 /* NetworkService.swift */; };
+		000000000000000000000014 /* LoginRequestModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000013 /* LoginRequestModel.swift */; };
+		000000000000000000000016 /* LoginResponseModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000015 /* LoginResponseModel.swift */; };
+		000000000000000000000018 /* WeatherResponseModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000017 /* WeatherResponseModel.swift */; };
+		00000000000000000000001A /* ForecastResponseModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000019 /* ForecastResponseModel.swift */; };
+		00000000000000000000001C /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000001B /* LoginViewController.swift */; };
+		00000000000000000000001E /* LoginViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000001D /* LoginViewModel.swift */; };
+		000000000000000000000020 /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000001F /* HomeViewController.swift */; };
+		000000000000000000000022 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000021 /* HomeViewModel.swift */; };
+		000000000000000000000024 /* CitiesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000023 /* CitiesViewController.swift */; };
+		000000000000000000000026 /* CitiesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000025 /* CitiesViewModel.swift */; };
+		000000000000000000000028 /* WeatherDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000027 /* WeatherDetailViewController.swift */; };
+		00000000000000000000002A /* WeatherDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000029 /* WeatherDetailViewModel.swift */; };
+		00000000000000000000002C /* ForecastViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000002B /* ForecastViewController.swift */; };
+		00000000000000000000002E /* ForecastViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000002D /* ForecastViewModel.swift */; };
+		000000000000000000000030 /* ProfileViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000002F /* ProfileViewController.swift */; };
+		000000000000000000000032 /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000031 /* ProfileViewModel.swift */; };
+		000000000000000000000037 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000033 /* Main.storyboard */; };
+		000000000000000000000038 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000034 /* LaunchScreen.storyboard */; };
+		000000000000000000000039 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000035 /* Assets.xcassets */; };
+		B74D180E302E99BE009CB99A /* LoginUI.swift in Sources */ = {isa = PBXBuildFile; fileRef = B74D180D302E99BE009CB99A /* LoginUI.swift */; };
+		B74D1810302EA0CB009CB99A /* LoginViewController+Layout.swift in Sources */ = {isa = PBXBuildFile; fileRef = B74D180F302EA0CB009CB99A /* LoginViewController+Layout.swift */; };
+		000000000000000000000059 /* CoreDataStack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000058 /* CoreDataStack.swift */; };
+		00000000000000000000005B /* FavoriteCity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000005A /* FavoriteCity.swift */; };
+		00000000000000000000005D /* WeatherCodeFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000005C /* WeatherCodeFormatter.swift */; };
+		000000000000000000000060 /* PROYECTO_CLIMA.xcdatamodeld in Resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000005F /* PROYECTO_CLIMA.xcdatamodeld */; };
+		000000000000000000000062 /* CoreData.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 000000000000000000000061 /* CoreData.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		000000000000000000000003 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		000000000000000000000005 /* PrimaryButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrimaryButton.swift; sourceTree = "<group>"; };
+		000000000000000000000007 /* UIView+Constraints.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIView+Constraints.swift"; sourceTree = "<group>"; };
+		000000000000000000000009 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
+		00000000000000000000000B /* HTTPMethod.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTTPMethod.swift; sourceTree = "<group>"; };
+		00000000000000000000000D /* Endpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Endpoint.swift; sourceTree = "<group>"; };
+		00000000000000000000000F /* NetworkError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkError.swift; sourceTree = "<group>"; };
+		000000000000000000000011 /* NetworkService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkService.swift; sourceTree = "<group>"; };
+		000000000000000000000013 /* LoginRequestModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginRequestModel.swift; sourceTree = "<group>"; };
+		000000000000000000000015 /* LoginResponseModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginResponseModel.swift; sourceTree = "<group>"; };
+		000000000000000000000017 /* WeatherResponseModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherResponseModel.swift; sourceTree = "<group>"; };
+		000000000000000000000019 /* ForecastResponseModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForecastResponseModel.swift; sourceTree = "<group>"; };
+		00000000000000000000001B /* LoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewController.swift; sourceTree = "<group>"; };
+		00000000000000000000001D /* LoginViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewModel.swift; sourceTree = "<group>"; };
+		00000000000000000000001F /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
+		000000000000000000000021 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		000000000000000000000023 /* CitiesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CitiesViewController.swift; sourceTree = "<group>"; };
+		000000000000000000000025 /* CitiesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CitiesViewModel.swift; sourceTree = "<group>"; };
+		000000000000000000000027 /* WeatherDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherDetailViewController.swift; sourceTree = "<group>"; };
+		000000000000000000000029 /* WeatherDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherDetailViewModel.swift; sourceTree = "<group>"; };
+		00000000000000000000002B /* ForecastViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForecastViewController.swift; sourceTree = "<group>"; };
+		00000000000000000000002D /* ForecastViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForecastViewModel.swift; sourceTree = "<group>"; };
+		00000000000000000000002F /* ProfileViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewController.swift; sourceTree = "<group>"; };
+		000000000000000000000031 /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewModel.swift; sourceTree = "<group>"; };
+		000000000000000000000033 /* Main.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Main.storyboard; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		000000000000000000000034 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		000000000000000000000035 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		000000000000000000000036 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		00000000000000000000003E /* PROYECTO_CLIMA.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PROYECTO_CLIMA.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B74D180D302E99BE009CB99A /* LoginUI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginUI.swift; sourceTree = "<group>"; };
+		B74D180F302EA0CB009CB99A /* LoginViewController+Layout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LoginViewController+Layout.swift"; sourceTree = "<group>"; };
+		000000000000000000000058 /* CoreDataStack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataStack.swift; sourceTree = "<group>"; };
+		00000000000000000000005A /* FavoriteCity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoriteCity.swift; sourceTree = "<group>"; };
+		00000000000000000000005C /* WeatherCodeFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherCodeFormatter.swift; sourceTree = "<group>"; };
+		00000000000000000000005E /* PROYECTO_CLIMA.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = PROYECTO_CLIMA.xcdatamodel; sourceTree = "<group>"; };
+		000000000000000000000061 /* CoreData.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreData.framework; path = System/Library/Frameworks/CoreData.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000000000041 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000062 /* CoreData.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00000000000000000000003C /* PROYECTO_CLIMA */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000001 /* AppDelegate.swift */,
+				000000000000000000000003 /* SceneDelegate.swift */,
+				000000000000000000000049 /* DesignSystem */,
+				00000000000000000000004C /* Helpers */,
+				000000000000000000000050 /* Networking */,
+				000000000000000000000057 /* Views */,
+				000000000000000000000063 /* Persistence */,
+				00000000000000000000005F /* PROYECTO_CLIMA.xcdatamodeld */,
+				000000000000000000000061 /* CoreData.framework */,
+				000000000000000000000033 /* Main.storyboard */,
+				000000000000000000000034 /* LaunchScreen.storyboard */,
+				000000000000000000000035 /* Assets.xcassets */,
+				000000000000000000000036 /* Info.plist */,
+				00000000000000000000003D /* Products */,
+			);
+			path = PROYECTO_CLIMA;
+			sourceTree = "<group>";
+		};
+		00000000000000000000003D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000003E /* PROYECTO_CLIMA.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		000000000000000000000048 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000005 /* PrimaryButton.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		000000000000000000000049 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000048 /* Components */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		00000000000000000000004A /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000007 /* UIView+Constraints.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		00000000000000000000004B /* Constants */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000009 /* AppConfig.swift */,
+			);
+			path = Constants;
+			sourceTree = "<group>";
+		};
+		00000000000000000000004C /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000004A /* Extensions */,
+				00000000000000000000004B /* Constants */,
+				000000000000000000000064 /* Formatters */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
+		000000000000000000000064 /* Formatters */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000005C /* WeatherCodeFormatter.swift */,
+			);
+			path = Formatters;
+			sourceTree = "<group>";
+		};
+		000000000000000000000063 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000058 /* CoreDataStack.swift */,
+				00000000000000000000005A /* FavoriteCity.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		00000000000000000000004D /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000000B /* HTTPMethod.swift */,
+				00000000000000000000000D /* Endpoint.swift */,
+				00000000000000000000000F /* NetworkError.swift */,
+				000000000000000000000011 /* NetworkService.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		00000000000000000000004E /* Login */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000013 /* LoginRequestModel.swift */,
+				000000000000000000000015 /* LoginResponseModel.swift */,
+			);
+			path = Login;
+			sourceTree = "<group>";
+		};
+		00000000000000000000004F /* Weather */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000017 /* WeatherResponseModel.swift */,
+				000000000000000000000019 /* ForecastResponseModel.swift */,
+			);
+			path = Weather;
+			sourceTree = "<group>";
+		};
+		000000000000000000000050 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000004D /* Core */,
+				00000000000000000000004E /* Login */,
+				00000000000000000000004F /* Weather */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		000000000000000000000051 /* Login */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000001B /* LoginViewController.swift */,
+				00000000000000000000001D /* LoginViewModel.swift */,
+				B74D180D302E99BE009CB99A /* LoginUI.swift */,
+				B74D180F302EA0CB009CB99A /* LoginViewController+Layout.swift */,
+			);
+			path = Login;
+			sourceTree = "<group>";
+		};
+		000000000000000000000052 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000001F /* HomeViewController.swift */,
+				000000000000000000000021 /* HomeViewModel.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		000000000000000000000053 /* Cities */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000023 /* CitiesViewController.swift */,
+				000000000000000000000025 /* CitiesViewModel.swift */,
+			);
+			path = Cities;
+			sourceTree = "<group>";
+		};
+		000000000000000000000054 /* WeatherDetail */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000027 /* WeatherDetailViewController.swift */,
+				000000000000000000000029 /* WeatherDetailViewModel.swift */,
+			);
+			path = WeatherDetail;
+			sourceTree = "<group>";
+		};
+		000000000000000000000055 /* Forecast */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000002B /* ForecastViewController.swift */,
+				00000000000000000000002D /* ForecastViewModel.swift */,
+			);
+			path = Forecast;
+			sourceTree = "<group>";
+		};
+		000000000000000000000056 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000002F /* ProfileViewController.swift */,
+				000000000000000000000031 /* ProfileViewModel.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		000000000000000000000057 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000051 /* Login */,
+				000000000000000000000052 /* Home */,
+				000000000000000000000053 /* Cities */,
+				000000000000000000000054 /* WeatherDetail */,
+				000000000000000000000055 /* Forecast */,
+				000000000000000000000056 /* Profile */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		00000000000000000000003B /* PROYECTO_CLIMA */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000043 /* Build configuration list for PBXNativeTarget "PROYECTO_CLIMA" */;
+			buildPhases = (
+				00000000000000000000003F /* Sources */,
+				000000000000000000000041 /* Frameworks */,
+				000000000000000000000040 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PROYECTO_CLIMA;
+			productName = PROYECTO_CLIMA;
+			productReference = 00000000000000000000003E /* PROYECTO_CLIMA.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		00000000000000000000003A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					00000000000000000000003B = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 000000000000000000000042 /* Build configuration list for PBXProject "PROYECTO_CLIMA" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 00000000000000000000003C /* PROYECTO_CLIMA */;
+			productRefGroup = 00000000000000000000003D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				00000000000000000000003B /* PROYECTO_CLIMA */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000000000040 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000037 /* Main.storyboard in Resources */,
+				000000000000000000000038 /* LaunchScreen.storyboard in Resources */,
+				000000000000000000000039 /* Assets.xcassets in Resources */,
+				000000000000000000000060 /* PROYECTO_CLIMA.xcdatamodeld in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		00000000000000000000003F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000002 /* AppDelegate.swift in Sources */,
+				000000000000000000000004 /* SceneDelegate.swift in Sources */,
+				000000000000000000000006 /* PrimaryButton.swift in Sources */,
+				000000000000000000000008 /* UIView+Constraints.swift in Sources */,
+				00000000000000000000000A /* AppConfig.swift in Sources */,
+				00000000000000000000000C /* HTTPMethod.swift in Sources */,
+				B74D1810302EA0CB009CB99A /* LoginViewController+Layout.swift in Sources */,
+				000000000000000000000059 /* CoreDataStack.swift in Sources */,
+				00000000000000000000005B /* FavoriteCity.swift in Sources */,
+				00000000000000000000005D /* WeatherCodeFormatter.swift in Sources */,
+				00000000000000000000000E /* Endpoint.swift in Sources */,
+				000000000000000000000010 /* NetworkError.swift in Sources */,
+				000000000000000000000012 /* NetworkService.swift in Sources */,
+				000000000000000000000014 /* LoginRequestModel.swift in Sources */,
+				000000000000000000000016 /* LoginResponseModel.swift in Sources */,
+				000000000000000000000018 /* WeatherResponseModel.swift in Sources */,
+				00000000000000000000001A /* ForecastResponseModel.swift in Sources */,
+				00000000000000000000001C /* LoginViewController.swift in Sources */,
+				00000000000000000000001E /* LoginViewModel.swift in Sources */,
+				000000000000000000000020 /* HomeViewController.swift in Sources */,
+				000000000000000000000022 /* HomeViewModel.swift in Sources */,
+				000000000000000000000024 /* CitiesViewController.swift in Sources */,
+				000000000000000000000026 /* CitiesViewModel.swift in Sources */,
+				000000000000000000000028 /* WeatherDetailViewController.swift in Sources */,
+				00000000000000000000002A /* WeatherDetailViewModel.swift in Sources */,
+				00000000000000000000002C /* ForecastViewController.swift in Sources */,
+				00000000000000000000002E /* ForecastViewModel.swift in Sources */,
+				B74D180E302E99BE009CB99A /* LoginUI.swift in Sources */,
+				000000000000000000000030 /* ProfileViewController.swift in Sources */,
+				000000000000000000000032 /* ProfileViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCVersionGroup section */
+		00000000000000000000005F /* PROYECTO_CLIMA.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				00000000000000000000005E /* PROYECTO_CLIMA.xcdatamodel */,
+			);
+			currentVersion = 00000000000000000000005E /* PROYECTO_CLIMA.xcdatamodel */;
+			path = PROYECTO_CLIMA.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000000000044 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		000000000000000000000045 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		000000000000000000000046 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PROYECTO_CLIMA/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.estiven.PROYECTOCLIMA;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		000000000000000000000047 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PROYECTO_CLIMA/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.estiven.PROYECTOCLIMA;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000000000042 /* Build configuration list for PBXProject "PROYECTO_CLIMA" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000044 /* Debug */,
+				000000000000000000000045 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000043 /* Build configuration list for PBXNativeTarget "PROYECTO_CLIMA" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000046 /* Debug */,
+				000000000000000000000047 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 00000000000000000000003A /* Project object */;
+}

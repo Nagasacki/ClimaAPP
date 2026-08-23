@@ -2,19 +2,18 @@ import UIKit
 
 final class LoginViewController: UIViewController {
 
-  
     private let viewModel = LoginViewModel()
-
     let ui = LoginUI()
 
-    
     override func viewDidLoad() {
         super.viewDidLoad()
 
         setupUI()
         setupActions()
         bindViewModel()
+      
     }
+
     private func setupActions() {
         ui.loginButton.addTarget(self, action: #selector(loginTapped), for: .touchUpInside)
     }
@@ -32,20 +31,21 @@ final class LoginViewController: UIViewController {
 
             case let .success(token):
                 self.setLoading(false)
-
                 print("LOGIN CORRECTO. TOKEN:", token)
 
-                let homeViewController = HomeViewController(
-                    userEmail: self.ui.emailTextField.text ?? ""
-                )
-                let navigationController = UINavigationController(rootViewController: homeViewController)
+                // 1. Instanciamos tu nuevo TabBar en lugar del Home
+                let mainTabBar = MainTabBarController()
 
-                navigationController.modalPresentationStyle = .fullScreen
+                // 2. Buscamos la ventana principal de la app
+                guard let windowScene = UIApplication.shared.connectedScenes.first as? UIWindowScene,
+                      let window = windowScene.windows.first else {
+                    return
+                }
 
-                self.present(
-                    navigationController,
-                    animated: true
-                )
+                // 3. Cambiamos el rootViewController con una transición suave
+                UIView.transition(with: window, duration: 0.3, options: .transitionCrossDissolve, animations: {
+                    window.rootViewController = mainTabBar
+                }, completion: nil)
 
             case let .error(message):
                 self.setLoading(false)
@@ -65,7 +65,6 @@ final class LoginViewController: UIViewController {
             )
         }
     }
-
 
     private func setLoading(_ loading: Bool) {
         ui.loginButton.isEnabled = !loading
@@ -121,5 +120,5 @@ final class LoginViewController: UIViewController {
         field.rightViewMode = .always
         return field
     }
+    
 }
-

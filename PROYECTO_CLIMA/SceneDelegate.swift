@@ -13,6 +13,17 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
         let window = UIWindow(windowScene: windowScene)
 
+        if let _ = KeychainHelper.read(forKey: KeychainKeys.email),
+           KeychainHelper.read(forKey: KeychainKeys.token) != nil {
+           
+            // Si hay sesión, lanzamos el Tab Bar que acabamos de crear
+            window.rootViewController = MainTabBarController()
+           
+        } else {
+            // Si no hay sesión, vamos al Login
+            window.rootViewController = LoginViewController()
+        }
+        /**
         if let savedEmail = KeychainHelper.read(forKey: KeychainKeys.email),
            KeychainHelper.read(forKey: KeychainKeys.token) != nil {
 
@@ -21,6 +32,7 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         } else {
             window.rootViewController = LoginViewController()
         }
+         */
 
         window.makeKeyAndVisible()
 

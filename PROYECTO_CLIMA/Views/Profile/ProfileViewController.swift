@@ -113,9 +113,19 @@ final class ProfileViewController: UIViewController {
 
     @objc
     private func logoutTapped() {
+        //Primero, vamos a borro las credenciales del usuario
         KeychainHelper.delete(forKey: KeychainKeys.token)
         KeychainHelper.delete(forKey: KeychainKeys.email)
-
-        navigationController?.presentingViewController?.dismiss(animated: true)
+        //Segundo, que se busque la pantalla principal de logueo
+        guard let windowScene = UIApplication.shared.connectedScenes.first as? UIWindowScene,
+              let window = windowScene.windows.first else {
+            return
+        }
+        //Tercero, instancio la pantalla de logueo
+        let loginVC = LoginViewController()
+        //Cuarto, cambio la vista raiz con una transicion suave
+        UIView.transition(with: window, duration: 0.3, options: .transitionCrossDissolve, animations:{
+            window.rootViewController = loginVC
+        }, completion: nil)
     }
 }
